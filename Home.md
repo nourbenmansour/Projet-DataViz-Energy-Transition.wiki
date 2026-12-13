@@ -16,8 +16,6 @@ On lit partout que les énergies propres progressent à toute vitesse, mais cela
 
 ### Sujet et problématique
 
-Le sujet du projet est : **« Transition énergétique : le monde est-il réellement en train de passer aux énergies propres ? »**. Son objectif est d'analyser et de visualiser l'évolution du secteur énergétique mondial : consommation et production, dépendance des pays aux fossiles et aux renouvelables, pays qui progressent le plus, liens entre énergie, développement économique et CO₂, évolution du mix.
-
 **Problématique :** *Comment évoluent la production et la consommation d'énergie dans le monde, et dans quelle mesure les pays progressent-ils vers une transition énergétique bas carbone ?*
 
 Notre question d'atelier (« remplacement ou ajout ? ») est la façon dont nous répondons concrètement à cette problématique. Elle couvre les questions du sujet de la manière suivante :
@@ -30,8 +28,6 @@ Notre question d'atelier (« remplacement ou ajout ? ») est la façon dont nous
 | 4. Lien entre développement économique, consommation et CO₂ ? | Fiche pays (PIB et CO₂ par habitant à côté du fossile) ; vue dédiée seulement si le temps le permet |
 | 5. La hausse des renouvelables s'accompagne-t-elle d'une baisse du CO₂ ? | Fiche pays : évolution du CO₂ à côté de celle du fossile |
 
-Le sujet annonce des dashboards sur quatre axes : vue globale, mix énergétique, comparaison des pays, transition bas carbone. Notre page correspond à ces axes : la vue A (globale et mix), la vue B (comparaison des pays), la vue C (transition bas carbone par pays) et, en extension, une vue sur la chaîne d'approvisionnement des technologies propres (qui extrait, raffine et exporte les minerais de la transition). *Note : le descriptif du sujet mentionne Tableau ; les consignes de l'UE imposent D3.js, que nous utilisons.*
-
 ## 2. Public cible et tâches
 
 - **Public principal :** grand public averti (étudiants, citoyens curieux, journalistes non spécialistes) qui connaît les mots « renouvelable » et « CO₂ » mais pas la différence entre part (%) et volume (TWh).
@@ -43,11 +39,9 @@ Trois tâches que la visualisation permet d'effectuer :
 2. **Repérer, parmi les 30 plus gros consommateurs, les pays en remplacement (fossile en baisse) et ceux en ajout (fossile encore en hausse) entre 2015 et 2024.** *Exemple : « La Chine et l'Inde réduisent-elles leur fossile, ou en ajoutent-elles ? Qui fait le contraire ? »*
 3. **Identifier quels grands pays ont déjà passé leur pic de consommation fossile, et en quelle année.** *Exemple : « Les États-Unis ont-ils passé leur pic ? En quelle année ? »*
 
-Ces tâches correspondent aux trois questions qu'un lecteur se pose naturellement : qu'est-ce qui se passe dans le monde ? chez qui ? depuis quand ? Elles suivent une progression du général au particulier (monde, comparaison entre pays, trajectoire d'un pays) et appellent trois vues différentes. La première corrige l'idée « les renouvelables explosent, donc le fossile recule » ; la deuxième compare les pays sur leur évolution plutôt que sur leur niveau (ce qui évite de toujours mettre en tête ceux qui ont de l'hydraulique ou du nucléaire depuis longtemps) ; la troisième donne une réponse datée qui se retient.
-
 ## 3. Sources de données
 
-*Fichiers et pages vérifiés le 13 décembre 2026 ; la qualité sera contrôlée lors du nettoyage. Les sources S7 à S11 sont des ajouts recommandés : S7 et S8 sont les plus utiles, S9 à S11 sont optionnelles.*
+*Fichiers et pages vérifiés le 13 décembre 2026 ; la qualité sera contrôlée lors du nettoyage. S7 et S8 sont des ajouts recommandés.*
 
 | Source | Contenu | Intérêt principal | Limites |
 |---|---|---|---|
@@ -59,23 +53,15 @@ Ces tâches correspondent aux trois questions qu'un lecteur se pose naturellemen
 | **S6. Banque mondiale (WDI)** *(complément)* | PIB par habitant (PPA) après 2022. | Comble le manque de S1 sur le PIB, pour la fiche pays. | À joindre par code ISO3 ; conventions de PIB différentes de celles de S1 (à ne pas mélanger dans une même courbe). |
 | **S7. OWID, CO₂ and Greenhouse Gas Emissions** (CSV / XLSX, une ligne par pays et par année ; [github.com/owid/co2-data](https://github.com/owid/co2-data)) *(recommandée)* | Émissions de CO₂ annuelles, par habitant, cumulées, avec trade ; CO₂ pour la plupart des pays depuis 1950 ; mêmes clés pays / année que S1 ; codebook fourni. | **Source la plus facile à ajouter** : elle répond aux questions 4 et 5 du sujet (lien entre énergie, économie et CO₂) sans nouveau format de jointure. Maintenue par OWID (mise à jour le 10/11/2026). | Cadre méthodologique différent de S1 (Global Carbon Budget) ; population 2024 et après issue de projections de l'ONU. |
 | **S8. Ember, Yearly Electricity Data** (CSV ; plus de 200 pays ; production, capacité, émissions, demande) *(recommandée)* | Production d'électricité par source, part du propre, intensité carbone de l'électricité ; mise à jour deux fois par mois. | Permet de comparer électricité et énergie totale (idée 3 de l'atelier) et d'expliquer pourquoi le propre paraît plus important dans l'électricité. Citable (« Ember, 2026 »). | Électricité seulement ; le format de téléchargement a changé en juillet 2026 : relire la documentation avant le script de nettoyage. |
-| **S9. IRENA, Renewable Energy Statistics 2026** (capacités installées par pays et technologie, 2000-2025) *(optionnelle)* | Capacités solaire, éolien, hydraulique, etc. par pays, en GW ; reprises sous licence CC BY par OWID. | Montre le rythme d'installation (la cause) à côté de la consommation (l'effet) ; répond à l'idée « vitesse de croissance par source ». | Une capacité installée n'est pas de l'énergie produite ; la production est publiée sur une période plus courte (jusqu'en 2024). |
-| **S10. USGS, Mineral Commodity Summaries 2026** (data release en CSV, production minière mondiale par pays pour plus de 90 minéraux, 2021-2025) et sa reprise par **OWID** (USGS et British Geological Survey, plus de 150 pays) *(extension)* | Lithium, cobalt, nickel, cuivre, terres rares : qui extrait quoi. Accès libre et sans compte. | **Alternative gratuite à l'IEA** pour la vue « chaîne d'approvisionnement » : l'extraction par pays est directement exploitable. | Peu d'années dans le data release USGS ; le raffinage (plus concentré que l'extraction) n'y figure pas : il faut l'IEA (S5) ou les graphiques publiés de l'IEA. |
-| **S11. UN Comtrade** *(extension, accès direct)* | Commerce par pays à l'échelle HS 6 chiffres. C'est la source que l'Atlas (S3) nettoie. | Utile seulement si l'Atlas ne couvre pas un produit précis. | API limitée sans abonnement ; données brutes avec incohérences entre déclarants : préférer l'Atlas. |
-
-**Fusion des sources.** S1 est la base unique des vues A, B et C (clé : code ISO3 + année, agrégats exclus). S7 (CO₂), S8 (Ember) et S6 (PIB) se joignent à S1 par code ISO3 et année pour la fiche pays ; S9 aussi si nous l'utilisons. S3, S4, S5, S10 et S11 restent séparées et n'alimentent que l'extension « ressources critiques ». S2 n'est utilisée que pour des tests.
-
-**Nos recommandations, par ordre de priorité.** (1) S1 pour A, B et C ; (2) **S7 (CO₂)** pour la fiche pays, c'est le meilleur gain pour le moins d'effort ; (3) S8 (Ember) pour l'encadré électricité vs énergie totale ; (4) S6 pour le PIB ; (5) S9 si le temps le permet ; (6) pour l'extension : S3 (Atlas) pour le commerce et S10 (USGS) pour l'extraction.
+**Fusion des sources.** S1 est la base unique des vues A, B et C (clé : code ISO3 + année, agrégats exclus). S6 (PIB), S7 (CO₂) et S8 (Ember) se joignent à S1 par code ISO3 et année pour la fiche pays. S3, S4 et S5 n'alimentent que l'extension « ressources critiques ».
 
 **Où sont les données.** Les jeux de données et les fichiers de travail sont centralisés dans un **dossier Google Drive partagé du groupe** ([lien](https://drive.google.com/drive/folders/1PBPNhiST2X0UAqm8P-OXBfdZylMbGUjT)). Le dépôt GitHub contient le code, les JSON légers de chaque vue et la documentation.
 
 **Préparation des données.** Script Python (pandas) hors ligne, qui lit le fichier OWID, filtre les pays par code ISO, calcule les parts de la hausse et les années de pic, et exporte un fichier JSON léger par vue.
 
 **Plan de secours :**
-- si les variations annuelles manquent pour un pays : les recalculer (niveau de l'année N moins niveau de N-1) ;
 - si un pays n'a pas de données détaillées : l'exclure des vues B et C et le lister dans une note, sans l'ignorer en silence ;
 - si la série d'un pays démarre tard et que son pic précède les données : calculer le pic sur toute la série disponible (dès 1965) et signaler ces cas ;
-- si 2025 est partielle : s'arrêter à 2024 ;
 - si le CO₂ (S7) ne se joint pas proprement à S1 : afficher seulement le fossile dans la fiche pays, sans la courbe de CO₂ ;
 - si l'extension (commerce, minerais) est inexploitable dans les délais : l'abandonner ; le cœur du projet (S1) répond seul à la question.
 
@@ -84,7 +70,6 @@ Ces tâches correspondent aux trois questions qu'un lecteur se pose naturellemen
 1. **[Our World in Data, Energy](https://ourworldindata.org/energy).** *Points forts :* sources tracées, indicateurs comparables, bascule graphique / carte. *À améliorer :* un indicateur à la fois ; rien ne répond directement à « remplacement ou ajout ? ». C'est notre source, et notre manque à combler.
 2. **[Ember, Electricity Data Explorer](https://ember-energy.org/data/electricity-data-explorer/).** *Points forts :* récit clair, graphiques annotés, données récentes. *À améliorer :* limité à l'électricité, où le bas-carbone pèse bien plus que dans l'énergie totale, ce qui donne une image trop optimiste.
 3. **[Atlas of Economic Complexity](https://atlas.hks.harvard.edu/) et [Growth Lab](https://growthlab.hks.harvard.edu/) (Harvard).** *Points forts :* données de commerce nettoyées sur plus de 50 ans, vues par pays et par produit, travaux sur les chaînes de valeur de l'énergie propre. *À améliorer :* concepts difficiles pour le grand public (complexité économique), pas de lien direct avec la consommation d'énergie ; nous les utilisons pour la dépendance aux importations.
-4. **[Gapminder](https://www.gapminder.org/tools/) (Hans Rosling).** *Points forts :* l'animation rend une évolution lisible et marquante. *À améliorer :* le mouvement seul empêche une lecture précise ; nous gardons l'année visible et un curseur manuel.
 5. **Shneiderman (1996), *The Eyes Have It*.** *Points forts :* le principe « vue d'ensemble, puis zoom et filtre, puis détails à la demande » structure notre parcours (A, puis B, puis C). *À améliorer :* principe général, à adapter avec des vues liées.
 
 ## 5. Organisation du groupe
@@ -125,10 +110,6 @@ Ces tâches correspondent aux trois questions qu'un lecteur se pose naturellemen
 | **12 janv.** | **Soutenance** | Tous |
 | 13-23 janv. | Corrections après la soutenance, documentation finale ; **rendu final le 23/01 à 23 h 59** | Documentation, tous |
 
-**Risques :** pic fossile mal défini quand la série démarre tard (plan B ci-dessus) ; méthode de substitution mal comprise du public (encadré explicatif, maquette 9) ; extension commerce trop lourde (abandonnée si besoin).
-
-**Choix techniques :** Python + pandas pour la préparation hors ligne ; **D3.js v7** pour la visualisation (exigé par l'UE ; le descriptif du sujet parlait de Tableau) car il permet les vues liées, les transitions et le contrôle fin des encodages ; Bootstrap ou Pico pour la grille ; `d3-scale-chromatic` (palette ColorBrewer, adaptée au daltonisme) ; GitHub Pages pour la démo. Séparer la préparation de l'affichage garde les pages légères.
-
 ## 6. Esquisses initiales
 
 *Cliquer sur une image pour l'agrandir. Les valeurs des esquisses sont données à titre d'exemple, sauf pour les trois idées retenues (étape 5) et les huit idées complémentaires (étape 2), calculées sur les données réelles d'Our World in Data.*
@@ -156,22 +137,13 @@ Pour répondre à la question retenue, nous avons esquissé dix idées de visual
 
 <a href="https://github.com/user-attachments/assets/147679c3-7f40-464d-9a83-d9903667c6f8"><img src="https://github.com/user-attachments/assets/147679c3-7f40-464d-9a83-d9903667c6f8" alt="Étape 2 : les dix idées" width="560"></a>
 
-**Huit idées complémentaires.** En regardant nos données, nous avons ajouté huit visualisations qui répondent aux mêmes tâches. Pour chacune, la feuille donne le but et les données que nous avons, que nous souhaiterions et que nous pouvons calculer. Les valeurs dessinées viennent des données d'Our World in Data (variations 2015-2024 et 2024, parts bas-carbone, PIB 2022).
-
-1. **Heatmap pays x année** du fossile : une case par pays et par année, vert si le fossile baisse, brun s'il monte (tâche 2).
-2. **100 carrés** : 32 carrés pour la part de la hausse 2015-2024 couverte par le bas-carbone (+6 139 TWh), 68 pour le fossile (+12 855 TWh) (tâche 1).
-3. **Haltères** : part du bas-carbone en 2015 et en 2024 pour dix grands pays (tâche 2).
-4. **Courbes cumulées depuis 2001** : +48 100 TWh pour le fossile contre +10 400 TWh pour le bas-carbone (tâche 1).
-5. **Cascade 2024** : la hausse de +3 500 TWh décomposée par source, charbon, pétrole, gaz, nucléaire, hydro, solaire, éolien et autres (tâche 1).
-6. **Classement** (bump chart) de huit grands pays par part de bas-carbone en 2000, 2010 et 2024 : le Japon passe du 3e au 6e rang, le Royaume-Uni du 6e au 3e (tâches 2 et 3).
-7. **Nuage richesse et fossile par habitant** : PIB par habitant et énergie fossile par habitant en 2022, pour répondre à la question 4 du sujet.
-8. **Jauges** : part de la hausse couverte par le bas-carbone, 32 % sur 2015-2024, 36 % en 2024, 21 % en 2018 (tâche 1).
+**Huit idées complémentaires.** Chaque feuille donne le but et les données que nous avons, souhaiterions et pouvons calculer ; les valeurs dessinées viennent des données d'Our World in Data (heatmap, 100 carrés, haltères, courbes cumulées, cascade, classement, richesse et fossile, jauges).
 
 <a href="https://github.com/user-attachments/assets/e87bfa51-f04a-4584-b9d0-1144af87c074"><img src="https://github.com/user-attachments/assets/e87bfa51-f04a-4584-b9d0-1144af87c074" alt="Idées complémentaires 1 à 4" width="640"></a>
 
 <a href="https://github.com/user-attachments/assets/a1ef2b59-a410-431d-b63c-556a045965bc"><img src="https://github.com/user-attachments/assets/a1ef2b59-a410-431d-b63c-556a045965bc" alt="Idées complémentaires 5 à 8" width="640"></a>
 
-Elles ne remplacent pas l'idée n° 2 choisie pour les Crazy 8s. Nous les gardons comme options : 2, 4, 5 et 8 pour la vue A, 1, 3 et 6 pour la vue B, 7 pour la fiche pays.
+Elles ne remplacent pas l'idée n° 2 choisie pour les Crazy 8s ; nous les gardons comme options pour les vues A, B et la fiche pays.
 
 ### Étape 3 : esquisser les données
 
@@ -188,8 +160,6 @@ Pour chaque esquisse, nous avons listé les données que nous avons, celles que 
 | Production de charbon, pétrole et gaz (TWh, 34 à 50 pays) | Minerais critiques (lithium, cobalt, terres rares) et composants | Taux de croissance moyen sur 5 et 10 ans par source |
 | Importations nettes d'électricité (TWh) | PIB après 2022 | Groupes de pays (continent, niveau de revenu) |
 | Population, PIB (jusqu'en 2022), consommation par habitant | Investissements dans les énergies propres par pays | Intensité carbone de l'énergie (CO₂ / TWh) après jointure |
-
-Les données disponibles viennent du jeu de données énergie d'Our World in Data. Les données souhaitées les plus faciles à obtenir sont les émissions de CO₂, dans le jeu de données CO₂ d'OWID qui a les mêmes clés pays et année (source S7, section 3).
 
 ### Étape 4 : Crazy 8s
 
@@ -243,23 +213,6 @@ Maquettes A, B et C :
 | 10 | Extension : ressources critiques (extraction et raffinage) |
 
 ### Approche de conception envisagée
-
-Le parcours tient sur une seule page, du général au particulier :
-
-```
-┌──────────────────────────────────────────────────────┐
-│  Le propre remplace-t-il le fossile ... ou s'y ajoute ?│  <- phrase-réponse
-├───────────────────────────────────┬──────────────────┤
-│ A  barres par année               │ chiffres de      │
-│    propre (haut) / fossile (bas)  │ l'année survolée │
-│    [ 1 an | moyenne 3 ans ] [monde|pays]             │
-├───────────────────────┬───────────┴──────────────────┤
-│ B  nuage                │ C  small multiples         │
-│  remplacement / ajout   │  pic fossile par pays      │
-├─────────────────────────┴────────────────────────────┤
-│ filtre d'année · continent · méthode et sources       │
-└──────────────────────────────────────────────────────┘
-```
 
 Encodages prévus :
 - **Vue A (barres divergentes) :** variation annuelle en TWh ; bas-carbone au-dessus de l'axe (vert-bleu), fossile en dessous (brun) ; bascule 1 an / moyenne sur 3 ans pour lisser le Covid ; survol = chiffres et part de la hausse couverte.
