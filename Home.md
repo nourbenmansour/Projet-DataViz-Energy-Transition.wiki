@@ -1,8 +1,10 @@
 # ENERGY SHIFT : les énergies propres remplacent-elles le fossile, ou s'y ajoutent-elles ?
 
 *Cours : Principes de design et visualisation (UE-INF2353M), Université Lyon 1, M2, 2026-2027*
+
 *Groupe : Mohamed Nour Ben Salah, Nour Ben Mansour, Wissal Oueslati  (n° de groupe : 14)*
-*Dépôt : https://github.com/nourbenmansour/Projet-DataViz-Energy-Transition · Démo : [lien GitHub Pages, à venir]*
+
+*Dépôt : https://github.com/nourbenmansour/Projet-DataViz-Energy-Transition*
 
 ---
 
@@ -87,7 +89,7 @@ Ces tâches correspondent aux trois questions qu'un lecteur se pose naturellemen
 
 ## 5. Organisation du groupe
 
-*[À compléter et confirmer par l'équipe.]*
+*Organisation confirmée par les trois membres du groupe.*
 
 **Communication :**
 - **Discord** pour les échanges quotidiens et les réunions (partage d'écran) ;
