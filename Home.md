@@ -137,7 +137,7 @@ Ces tâches correspondent aux trois questions qu'un lecteur se pose naturellemen
 
 Nous avons écrit douze questions « Comment pourrait-on… ? » en précisant le public (QUI) et la tâche (QUOI), puis chacun a voté (trois votes par personne). La question « Comment pourrait-on permettre au grand public de voir si les énergies propres remplacent les énergies fossiles ou s'y ajoutent seulement ? » a reçu 3 votes sur 9, un de chaque membre. Celle sur la part de la nouvelle demande couverte par le propre et celle sur la dépendance aux importations en ont reçu 2 chacune.
 
-<a href="https://github.com/user-attachments/assets/97d14f48-a26e-486c-8392-75f567e32e2f"><img src="https://github.com/user-attachments/assets/97d14f48-a26e-486c-8392-75f567e32e2f" alt="Étape 1 : questions et vote" width="900"></a>
+<a href="https://github.com/user-attachments/assets/9ec9fe2d-958d-408e-8d23-8f0e0e7bae44"><img src="https://github.com/user-attachments/assets/9ec9fe2d-958d-408e-8d23-8f0e0e7bae44" alt="Étape 1 : questions et vote" width="700"></a>
 
 ### Étape 2 : brainstorming (10 idées)
 
@@ -154,7 +154,7 @@ Pour répondre à la question retenue, nous avons esquissé dix idées de visual
 9. Nuage part bas-carbone et CO₂ par habitant, avec la trajectoire de chaque pays.
 10. Fiche pays : une phrase-réponse et un mini-graphique.
 
-<a href="https://github.com/user-attachments/assets/4d1a9045-54c0-4495-9d1f-7a9de99f7e2b"><img src="https://github.com/user-attachments/assets/4d1a9045-54c0-4495-9d1f-7a9de99f7e2b" alt="Étape 2 : les dix idées" width="900"></a>
+<a href="https://github.com/user-attachments/assets/147679c3-7f40-464d-9a83-d9903667c6f8"><img src="https://github.com/user-attachments/assets/147679c3-7f40-464d-9a83-d9903667c6f8" alt="Étape 2 : les dix idées" width="560"></a>
 
 **Huit idées complémentaires.** En regardant nos données, nous avons ajouté huit visualisations qui répondent aux mêmes tâches. Pour chacune, la feuille donne le but et les données que nous avons, que nous souhaiterions et que nous pouvons calculer. Les valeurs dessinées viennent des données d'Our World in Data (variations 2015-2024 et 2024, parts bas-carbone, PIB 2022).
 
@@ -167,9 +167,9 @@ Pour répondre à la question retenue, nous avons esquissé dix idées de visual
 7. **Nuage richesse et fossile par habitant** : PIB par habitant et énergie fossile par habitant en 2022, pour répondre à la question 4 du sujet.
 8. **Jauges** : part de la hausse couverte par le bas-carbone, 32 % sur 2015-2024, 36 % en 2024, 21 % en 2018 (tâche 1).
 
-<a href="https://github.com/user-attachments/assets/6b8df49a-d405-488a-84f0-bed6bf380790"><img src="https://github.com/user-attachments/assets/6b8df49a-d405-488a-84f0-bed6bf380790" alt="Idées complémentaires 1 à 4" width="900"></a>
+<a href="https://github.com/user-attachments/assets/e87bfa51-f04a-4584-b9d0-1144af87c074"><img src="https://github.com/user-attachments/assets/e87bfa51-f04a-4584-b9d0-1144af87c074" alt="Idées complémentaires 1 à 4" width="640"></a>
 
-<a href="https://github.com/user-attachments/assets/0ecb7c06-221d-4b9a-bbbc-e0e0b1bef521"><img src="https://github.com/user-attachments/assets/0ecb7c06-221d-4b9a-bbbc-e0e0b1bef521" alt="Idées complémentaires 5 à 8" width="900"></a>
+<a href="https://github.com/user-attachments/assets/a1ef2b59-a410-431d-b63c-556a045965bc"><img src="https://github.com/user-attachments/assets/a1ef2b59-a410-431d-b63c-556a045965bc" alt="Idées complémentaires 5 à 8" width="640"></a>
 
 Elles ne remplacent pas l'idée n° 2 choisie pour les Crazy 8s. Nous les gardons comme options : 2, 4, 5 et 8 pour la vue A, 1, 3 et 6 pour la vue B, 7 pour la fiche pays.
 
@@ -177,7 +177,7 @@ Elles ne remplacent pas l'idée n° 2 choisie pour les Crazy 8s. Nous les gardon
 
 Pour chaque esquisse, nous avons listé les données que nous avons, celles que nous aimerions avoir et celles que nous pouvons calculer.
 
-<a href="https://github.com/user-attachments/assets/d2e9ed1e-0f23-4119-9fc4-d3a045172900"><img src="https://github.com/user-attachments/assets/d2e9ed1e-0f23-4119-9fc4-d3a045172900" alt="Étape 3 : esquisser les données" width="900"></a>
+<a href="https://github.com/user-attachments/assets/31490e30-c559-4199-9973-dc22d4f43482"><img src="https://github.com/user-attachments/assets/31490e30-c559-4199-9973-dc22d4f43482" alt="Étape 3 : esquisser les données" width="700"></a>
 
 | Données que nous avons | Données que nous souhaiterions | Données que nous pouvons calculer ou simuler |
 |---|---|---|
@@ -197,22 +197,11 @@ Nous avons choisi l'idée n° 2, « Qui couvre la nouvelle demande ? », parce q
 
 <table>
 <tr>
-<td align="center"><a href="https://github.com/user-attachments/assets/2718beae-481f-4869-8ce5-92f7dac37018"><img src="https://github.com/user-attachments/assets/2718beae-481f-4869-8ce5-92f7dac37018" alt="Crazy 8s de Mohamed Nour" width="320"></a><br>Mohamed Nour</td>
-<td align="center"><a href="https://github.com/user-attachments/assets/66e0e610-2f3f-44cd-9944-ced176a4471f"><img src="https://github.com/user-attachments/assets/66e0e610-2f3f-44cd-9944-ced176a4471f" alt="Crazy 8s de Nour" width="320"></a><br>Nour</td>
-<td align="center"><a href="https://github.com/user-attachments/assets/83570359-b65a-4fff-9c80-af156197eae5"><img src="https://github.com/user-attachments/assets/83570359-b65a-4fff-9c80-af156197eae5" alt="Crazy 8s de Wissal" width="320"></a><br>Wissal</td>
+<td align="center"><a href="https://github.com/user-attachments/assets/f5b2a249-90ac-42dc-bc4a-a2fa31d04890"><img src="https://github.com/user-attachments/assets/f5b2a249-90ac-42dc-bc4a-a2fa31d04890" alt="Crazy 8s de Mohamed Nour" width="260"></a><br>Mohamed Nour</td>
+<td align="center"><a href="https://github.com/user-attachments/assets/0920bf33-a68d-47df-9afa-898d1ef2fd94"><img src="https://github.com/user-attachments/assets/0920bf33-a68d-47df-9afa-898d1ef2fd94" alt="Crazy 8s de Nour" width="260"></a><br>Nour</td>
+<td align="center"><a href="https://github.com/user-attachments/assets/60eebf5c-f913-4edb-84d6-b8dc1d08ff13"><img src="https://github.com/user-attachments/assets/60eebf5c-f913-4edb-84d6-b8dc1d08ff13" alt="Crazy 8s de Wissal" width="260"></a><br>Wissal</td>
 </tr>
 </table>
-
-| # | Mohamed Nour | Nour | Wissal |
-|---|---|---|---|
-| 1 | Barres divergentes annuelles, monde | Barres empilées positives et négatives par source | Ligne cumulée fossile et bas-carbone depuis 2000 |
-| 2 | Moyenne glissante sur 3 ans | Une barre par décennie | Aires cumulées depuis 1990 |
-| 3 | Sélecteur de pays | Small multiples : 6 régions | Comparaison de 2 pays côte à côte |
-| 4 | Électricité seule | Énergie totale seule | Électricité et énergie totale superposées |
-| 5 | Nuage Δ bas-carbone / Δ fossile, un point par année | Même nuage, un point par pays | Même nuage animé dans le temps |
-| 6 | Heatmap pays × année (vert = remplacement, brun = ajout) | Calendrier type « GitHub » par pays | Carte : dernière année en remplacement ou en ajout |
-| 7 | Phrase-titre et mini-graphique | KPI « X % de la nouvelle demande couverte » | Jauge annuelle 0-100 % |
-| 8 | Barres animées « course » année par année | Waterfall de la variation d'une année par source | Pictogrammes : 1 carré = 100 TWh |
 
 ### Étape 5 : les 3 idées retenues
 
@@ -226,19 +215,19 @@ Un clic sur un pays dans B ouvre sa fiche (maquette 7) et met en évidence sa co
 
 Maquettes A, B et C :
 
-<a href="https://github.com/user-attachments/assets/8dcb9753-c4b2-45d3-8d62-1edbd859deb0"><img src="https://github.com/user-attachments/assets/8dcb9753-c4b2-45d3-8d62-1edbd859deb0" alt="Idée A : qui couvre la nouvelle demande ?" width="900"></a>
+<a href="https://github.com/user-attachments/assets/26e094e7-42be-42c6-afca-ce8a86461899"><img src="https://github.com/user-attachments/assets/26e094e7-42be-42c6-afca-ce8a86461899" alt="Idée A : qui couvre la nouvelle demande ?" width="700"></a>
 
-<a href="https://github.com/user-attachments/assets/87c15beb-08fd-4116-8c64-5afaf9b23826"><img src="https://github.com/user-attachments/assets/87c15beb-08fd-4116-8c64-5afaf9b23826" alt="Idée B : remplacement ou ajout, pays par pays" width="900"></a>
+<a href="https://github.com/user-attachments/assets/ce64e384-804d-407c-b018-dc548f71a23c"><img src="https://github.com/user-attachments/assets/ce64e384-804d-407c-b018-dc548f71a23c" alt="Idée B : remplacement ou ajout, pays par pays" width="700"></a>
 
-<a href="https://github.com/user-attachments/assets/524d9a93-1210-4b01-90d3-d86c239d9d2e"><img src="https://github.com/user-attachments/assets/524d9a93-1210-4b01-90d3-d86c239d9d2e" alt="Idée C : quels pays ont passé leur pic fossile ?" width="900"></a>
+<a href="https://github.com/user-attachments/assets/a53886da-1ca5-4509-8573-5a7c51b5cb87"><img src="https://github.com/user-attachments/assets/a53886da-1ca5-4509-8573-5a7c51b5cb87" alt="Idée C : quels pays ont passé leur pic fossile ?" width="700"></a>
 
 ### Maquettes de l'interface
 
 À partir des trois idées, nous avons esquissé les écrans de la page : l'accueil, les trois vues, la fiche d'un pays, le comparateur, l'encadré de méthode et l'extension.
 
-<a href="https://github.com/user-attachments/assets/5c9991f8-bc06-41e0-9ca3-b5d025c451b9"><img src="https://github.com/user-attachments/assets/5c9991f8-bc06-41e0-9ca3-b5d025c451b9" alt="Planche de maquettes 1 : maquettes 1 à 8" width="900"></a>
+<a href="https://github.com/user-attachments/assets/d2b2f600-d289-4b7e-8ea8-a72a56f1d0e2"><img src="https://github.com/user-attachments/assets/d2b2f600-d289-4b7e-8ea8-a72a56f1d0e2" alt="Planche de maquettes 1 : maquettes 1 à 8" width="560"></a>
 
-<a href="https://github.com/user-attachments/assets/f5e21a04-75d3-4586-a372-236925477ceb"><img src="https://github.com/user-attachments/assets/f5e21a04-75d3-4586-a372-236925477ceb" alt="Planche de maquettes 2 : maquettes 9 et 10" width="900"></a>
+<a href="https://github.com/user-attachments/assets/d50b8cc2-675d-41dc-8d9b-32d9b84f5eb5"><img src="https://github.com/user-attachments/assets/d50b8cc2-675d-41dc-8d9b-32d9b84f5eb5" alt="Planche de maquettes 2 : maquettes 9 et 10" width="700"></a>
 
 | N° | Maquette |
 |---|---|
