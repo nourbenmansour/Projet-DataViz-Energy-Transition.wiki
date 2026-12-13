@@ -10,15 +10,15 @@
 
 ## 1. Problème abordé et besoin
 
-On lit partout que les énergies propres progressent à toute vitesse, mais cela ne dit pas si elles **remplacent** le fossile ou **s'y ajoutent** pour une demande qui continue de croître. Dans les données d'Our World in Data (OWID), la consommation fossile mondiale a augmenté de 12 855 TWh entre 2015 et 2024, contre 6 139 TWh pour le bas-carbone (nucléaire et renouvelables) : le bas-carbone n'a couvert qu'environ un tiers de la hausse. Sa part dans l'énergie mondiale est passée de 9,7 % en 1990 à 13,4 % en 2024. Les graphiques courants (parts du mix, capacités installées) masquent cette nuance, parce qu'une part qui monte peut coexister avec un volume fossile qui monte aussi. Notre projet répond au besoin de rendre cette distinction visible, d'abord pour le monde, puis pays par pays, sans manipuler de fichiers.
+On lit partout que les énergies propres progressent à toute vitesse, mais cela ne dit pas si elles **remplacent** le fossile ou **s'y ajoutent** pour une demande qui continue de croître. Dans les données d'Our World in Data (OWID), la consommation fossile mondiale a augmenté de 12 855 TWh entre 2015 et 2024, contre 6 139 TWh pour le bas-carbone : environ un tiers de la hausse. Les graphiques courants (parts du mix) masquent cette nuance. Notre projet la rend visible, pour le monde puis pays par pays.
 
-*Précaution : ces données sont des statistiques de consommation, pas des expériences. Nos graphiques montrent des évolutions et des écarts entre pays ; ils ne démontrent pas pourquoi un pays réduit ou non son fossile. Par ailleurs, OWID calcule l'énergie primaire par la méthode de substitution (voir section 3).*
+*Précaution : ce sont des statistiques de consommation ; nos graphiques montrent des évolutions et des écarts entre pays, pas leurs causes. OWID utilise la méthode de substitution (section 3).*
 
 ### Sujet et problématique
 
 **Problématique :** *Comment évoluent la production et la consommation d'énergie dans le monde, et dans quelle mesure les pays progressent-ils vers une transition énergétique bas carbone ?*
 
-Notre question d'atelier (« remplacement ou ajout ? ») est la façon dont nous répondons concrètement à cette problématique. Elle couvre les questions du sujet de la manière suivante :
+Notre question d'atelier (« remplacement ou ajout ? ») répond aux questions du sujet comme suit :
 
 | Question du sujet | Où elle est traitée |
 |---|---|
@@ -41,28 +41,25 @@ Trois tâches que la visualisation permet d'effectuer :
 
 ## 3. Sources de données
 
-*Fichiers et pages vérifiés le 13 décembre 2026 ; la qualité sera contrôlée lors du nettoyage. S7 et S8 sont des ajouts recommandés.*
+*Fichiers et pages vérifiés le 13 décembre 2026 ; la qualité sera contrôlée lors du nettoyage. S5 et S6 sont des ajouts recommandés.*
 
 | Source | Contenu | Intérêt principal | Limites |
 |---|---|---|---|
 | **S1. Our World in Data, Energy dataset** (xlsx, 19 494 lignes × 130 colonnes, séries jusqu'en 2025) *(principale)* | Consommation par source (TWh), parts, **variations annuelles**, population, PIB. Compile le *Statistical Review of World Energy* (Energy Institute) et Ember. Colonnes utilisées : `fossil_fuels_energy_twh`, `low_carbon_energy_twh`, `*_annual_change_twh`. | Données harmonisées et documentées (codebook) ; les variations annuelles sont déjà calculées, ce qui rend les tâches 1 à 3 directes. | **Méthode de substitution** : l'électricité bas-carbone est comptée comme l'énergie fossile qu'il faudrait brûler pour la produire, ce qui gonfle sa part. Détail disponible pour environ 75 à 80 pays. PIB jusqu'en 2022. Les agrégats (Monde, continents) sont mélangés aux pays. |
-| **S2. Tables dérivées du groupe** (dossier Drive `datasets` : pays-année, mix long, régions, classement 2010-2024) | Mêmes données OWID remises en forme (formats long et large, noms en français). | Prêtes pour D3. | Calculent le mix avec une autre convention que S1 (13 % de bas-carbone en 2024 dans S1, plus de 18 % dans ces tables). **Jamais mélangées avec S1 dans une même vue.** |
-| **S3. Atlas of Economic Complexity** (Harvard Growth Lab, `atlas.hks.harvard.edu`) *(extension)* | Commerce international bilatéral par produit : HS 1992 (depuis 1995), HS 2012, HS 2022 en codes à 6 chiffres, SITC depuis 1962 ; données nettoyées par une méthode propre au Growth Lab. | Permet d'étudier les importations et la dépendance des pays (question votée à l'atelier), et de suivre des produits de la transition (batteries, panneaux solaires, minerais) ; ressource libre, citation obligatoire. | Le tableau de téléchargement est dynamique ; fichiers volumineux ; il faut choisir des codes HS précis ; c'est du commerce, pas de la consommation d'énergie. |
-| **S4. Growth Lab, travaux sur la transition verte** (`growthlab.hks.harvard.edu` ; indice Greenplexity, working paper *Mapping Economic Opportunities in Global Clean Energy Supply Chains*, 2026) | Cadre sur 12 chaînes d'approvisionnement de l'énergie propre. | Fournit la grille conceptuelle (extraction, transformation, fabrication, commerce, déploiement) pour l'extension. | Publication de recherche, pas un jeu de données directement exploitable pour toutes les vues. |
-| **S5. IEA, Critical Minerals** *(extension)* | Extraction et raffinage des minerais critiques. | Sépare qui extrait de qui raffine. | Compte gratuit nécessaire, peu de séries longues. |
-| **S6. Banque mondiale (WDI)** *(complément)* | PIB par habitant (PPA) après 2022. | Comble le manque de S1 sur le PIB, pour la fiche pays. | À joindre par code ISO3 ; conventions de PIB différentes de celles de S1 (à ne pas mélanger dans une même courbe). |
-| **S7. OWID, CO₂ and Greenhouse Gas Emissions** (CSV / XLSX, une ligne par pays et par année ; [github.com/owid/co2-data](https://github.com/owid/co2-data)) *(recommandée)* | Émissions de CO₂ annuelles, par habitant, cumulées, avec trade ; CO₂ pour la plupart des pays depuis 1950 ; mêmes clés pays / année que S1 ; codebook fourni. | **Source la plus facile à ajouter** : elle répond aux questions 4 et 5 du sujet (lien entre énergie, économie et CO₂) sans nouveau format de jointure. Maintenue par OWID (mise à jour le 10/11/2026). | Cadre méthodologique différent de S1 (Global Carbon Budget) ; population 2024 et après issue de projections de l'ONU. |
-| **S8. Ember, Yearly Electricity Data** (CSV ; plus de 200 pays ; production, capacité, émissions, demande) *(recommandée)* | Production d'électricité par source, part du propre, intensité carbone de l'électricité ; mise à jour deux fois par mois. | Permet de comparer électricité et énergie totale (idée 3 de l'atelier) et d'expliquer pourquoi le propre paraît plus important dans l'électricité. Citable (« Ember, 2026 »). | Électricité seulement ; le format de téléchargement a changé en juillet 2026 : relire la documentation avant le script de nettoyage. |
-**Fusion des sources.** S1 est la base unique des vues A, B et C (clé : code ISO3 + année, agrégats exclus). S6 (PIB), S7 (CO₂) et S8 (Ember) se joignent à S1 par code ISO3 et année pour la fiche pays. S3, S4 et S5 n'alimentent que l'extension « ressources critiques ».
+| **S2. Atlas of Economic Complexity** (Harvard Growth Lab, `atlas.hks.harvard.edu`) *(extension)* | Commerce international bilatéral par produit : HS 1992 (depuis 1995), HS 2012, HS 2022 en codes à 6 chiffres, SITC depuis 1962 ; données nettoyées par une méthode propre au Growth Lab. | Permet d'étudier les importations et la dépendance des pays (question votée à l'atelier), et de suivre des produits de la transition (batteries, panneaux solaires, minerais) ; ressource libre, citation obligatoire. | Le tableau de téléchargement est dynamique ; fichiers volumineux ; il faut choisir des codes HS précis ; c'est du commerce, pas de la consommation d'énergie. |
+| **S3. IEA, Critical Minerals** *(extension)* | Extraction et raffinage des minerais critiques. | Sépare qui extrait de qui raffine. | Compte gratuit nécessaire, peu de séries longues. |
+| **S4. Banque mondiale (WDI)** *(complément)* | PIB par habitant (PPA) après 2022. | Comble le manque de S1 sur le PIB, pour la fiche pays. | À joindre par code ISO3 ; conventions de PIB différentes de celles de S1 (à ne pas mélanger dans une même courbe). |
+| **S5. OWID, CO₂ and Greenhouse Gas Emissions** (CSV / XLSX, une ligne par pays et par année ; [github.com/owid/co2-data](https://github.com/owid/co2-data)) *(recommandée)* | Émissions de CO₂ annuelles, par habitant, cumulées, avec trade ; CO₂ pour la plupart des pays depuis 1950 ; mêmes clés pays / année que S1 ; codebook fourni. | **Source la plus facile à ajouter** : elle répond aux questions 4 et 5 du sujet (lien entre énergie, économie et CO₂) sans nouveau format de jointure. Maintenue par OWID (mise à jour le 10/11/2026). | Cadre méthodologique différent de S1 (Global Carbon Budget) ; population 2024 et après issue de projections de l'ONU. |
+| **S6. Ember, Yearly Electricity Data** (CSV ; plus de 200 pays ; production, capacité, émissions, demande) *(recommandée)* | Production d'électricité par source, part du propre, intensité carbone de l'électricité ; mise à jour deux fois par mois. | Permet de comparer électricité et énergie totale (idée 3 de l'atelier) et d'expliquer pourquoi le propre paraît plus important dans l'électricité. Citable (« Ember, 2026 »). | Électricité seulement ; le format de téléchargement a changé en juillet 2026 : relire la documentation avant le script de nettoyage. |
+**Fusion des sources.** S1 est la base unique des vues A, B et C (clé : code ISO3 + année, agrégats exclus). S4 (PIB), S5 (CO₂) et S6 (Ember) se joignent à S1 par code ISO3 et année pour la fiche pays. S2 et S3 n'alimentent que l'extension « ressources critiques ».
 
 **Où sont les données.** Les jeux de données et les fichiers de travail sont centralisés dans un **dossier Google Drive partagé du groupe** ([lien](https://drive.google.com/drive/folders/1PBPNhiST2X0UAqm8P-OXBfdZylMbGUjT)). Le dépôt GitHub contient le code, les JSON légers de chaque vue et la documentation.
 
 **Préparation des données.** Script Python (pandas) hors ligne, qui lit le fichier OWID, filtre les pays par code ISO, calcule les parts de la hausse et les années de pic, et exporte un fichier JSON léger par vue.
 
 **Plan de secours :**
-- si un pays n'a pas de données détaillées : l'exclure des vues B et C et le lister dans une note, sans l'ignorer en silence ;
 - si la série d'un pays démarre tard et que son pic précède les données : calculer le pic sur toute la série disponible (dès 1965) et signaler ces cas ;
-- si le CO₂ (S7) ne se joint pas proprement à S1 : afficher seulement le fossile dans la fiche pays, sans la courbe de CO₂ ;
+- si le CO₂ (S5) ne se joint pas proprement à S1 : afficher seulement le fossile dans la fiche pays, sans la courbe de CO₂ ;
 - si l'extension (commerce, minerais) est inexploitable dans les délais : l'abandonner ; le cœur du projet (S1) répond seul à la question.
 
 ## 4. Travaux connexes et inspirations
@@ -83,8 +80,6 @@ Trois tâches que la visualisation permet d'effectuer :
 
 **Sessions de travail hors séances :**
 - **deux sessions par semaine**, le **mardi et le jeudi de 20 h à 22 h** sur Discord (partage d'écran), plus une session longue le **dimanche de 14 h à 17 h** avant chaque jalon ;
-- sessions supplémentaires les 7 et 11 janvier pour la répétition de la soutenance (12/01).
-
 **Rôles.** Ils ne sont pas exclusifs : chaque membre code une vue, contribue à la conception, et relit le code d'un autre. Le tableau indique qui pilote chaque domaine (**P** = pilote, **A** = appui).
 
 | Domaine | Mohamed Nour | Wissal | Nour |
@@ -157,8 +152,6 @@ Pour chaque esquisse, nous avons listé les données que nous avons, celles que 
 | Consommation par source : charbon, pétrole, gaz, nucléaire, hydro, solaire, éolien (TWh) | Flux bilatéraux : qui vend de l'énergie à qui | Dépendance nette aux importations : (consommation − production) / consommation |
 | Parts de chaque source dans l'énergie et dans l'électricité (%) | Émissions de CO₂ par pays et par habitant | Année du pic de consommation fossile par pays |
 | Production d'électricité par source (TWh, jusqu'en 2025) | Énergie finale par usage (transport, chauffage, industrie) | Part du monde de chaque pays producteur |
-| Production de charbon, pétrole et gaz (TWh, 34 à 50 pays) | Minerais critiques (lithium, cobalt, terres rares) et composants | Taux de croissance moyen sur 5 et 10 ans par source |
-| Importations nettes d'électricité (TWh) | PIB après 2022 | Groupes de pays (continent, niveau de revenu) |
 | Population, PIB (jusqu'en 2022), consommation par habitant | Investissements dans les énergies propres par pays | Intensité carbone de l'énergie (CO₂ / TWh) après jointure |
 
 ### Étape 4 : Crazy 8s
@@ -221,11 +214,11 @@ Encodages prévus :
 - **Liens entre vues :** sélectionner un pays en B met en évidence sa courbe en C ; le filtre d'année met à jour la phrase-réponse.
 
 **Touche IA** (après le cœur du projet, vue B en priorité) :
-- **Typologie automatique des trajectoires :** un regroupement (k-means) des pays selon l'évolution de leur part bas-carbone et de leur fossile, pour faire apparaître quelques profils (« remplacement net », « ajout », « stagnation ») colorés dans la vue B. Le résultat est vérifié à la main avant d'être affiché.
-- **Commentaires de pays générés par un LLM, hors ligne :** une phrase-réponse par pays (maquette 7), produite à partir des chiffres du JSON, **relue et corrigée par nous**, puis stockée dans le fichier de données. Le site reste statique : aucun appel à un modèle dans le navigateur, donc aucune clé exposée et aucune phrase non vérifiée.
-- **Transparence :** une mention sur la page indique quelles parties ont été produites avec de l'IA et vérifiées par le groupe.
+- **Typologie automatique** : regroupement (k-means) des pays selon l'évolution de leur part bas-carbone et de leur fossile (« remplacement net », « ajout », « stagnation »), coloré dans la vue B et vérifié à la main.
+- **Commentaires de pays par un LLM, hors ligne** : une phrase-réponse par pays (maquette 7) générée à partir des chiffres, relue par nous et stockée dans le JSON. Le site reste statique, sans appel à un modèle.
+- **Transparence** : une mention indique les parties produites avec de l'IA et vérifiées par le groupe.
 
-**Priorités :** la vue A et la phrase-réponse d'abord (cœur du projet), puis B, puis C, puis la touche IA ; l'extension « ressources critiques » (maquette 10, données S3 et S5) seulement si le cœur est terminé.
+**Priorités :** la vue A et la phrase-réponse d'abord (cœur du projet), puis B, puis C, puis la touche IA ; l'extension « ressources critiques » (maquette 10, données S2 et S3) seulement si le cœur est terminé.
 
 **Couleurs :** 6 couleurs au maximum, lisible en noir et blanc ; vert-bleu = bas-carbone, brun = fossile, gris = reste.
 
