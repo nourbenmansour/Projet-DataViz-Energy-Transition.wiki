@@ -1,6 +1,6 @@
 # ENERGY SHIFT : les énergies propres remplacent-elles le fossile, ou s'y ajoutent-elles ?
 
-*Cours : Principes de design et visualisation (UE-INF2353M), Université Lyon 1, M2, 2026-2027*
+*Cours : Data Visualisation (UE-INF2353M), Université Lyon 1, M2, 2026-2027*
 
 *Groupe : Mohamed Nour Ben Salah, Nour Ben Mansour, Wissal Oueslati  (n° de groupe : 14)*
 
